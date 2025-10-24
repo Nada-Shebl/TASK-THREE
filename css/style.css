@@ -1,0 +1,124 @@
+*{
+    margin: 0;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+body{
+      background-image: url(../images/WhatsApp\ Image\ 2025-10-15\ at\ 16.58.03_047ad8bd.jpg);
+     background-repeat: no-repeat;
+     background-size: cover;
+     background-attachment: fixed;
+     background-position: center;
+}
+
+.titlediv1{
+            background-color: rgb(230, 237, 243);
+            height: 500px;
+            width: 80%;  
+            margin: auto;
+            border-radius: 10px;
+            margin-top: 25px;
+}
+
+.titleh1{
+        background-color: rgb(5, 49, 243);
+        color:white;
+        text-align: center;
+
+}
+.titlespan1{
+            background-color: yellow;
+            color: black;
+
+}
+.titlep1{
+background-color: rgb(50, 99, 206);
+color: white;
+width: 80%;
+height: 100px;
+text-align: center;
+margin: auto;
+margin-top: 25px;
+font-size: 18px;
+
+}
+.titleh2{
+    background-color:white;
+        color:rgb(19, 18, 18);
+        text-align: center;
+        margin-top: 25px;
+}
+
+.titlediv2{
+background-color:  rgb(50, 99, 206);
+            height: 240px;
+            width: 80%;  
+            margin: auto;
+            border-radius: 10px;
+            margin-top: 25px;
+}
+
+.titlep2{
+color: white;
+text-align: center;
+
+
+}
+.change{
+color: white;
+    padding-left: 40px;
+}
+
+.titlediv3{
+
+            background-color: rgb(230, 237, 243);
+            height: 280px;
+            width: 80%;  
+            margin: auto;
+            border-radius: 10px;
+            
+
+
+}
+
+.titlediv4{
+background-color: blue;
+height: 350px;
+width: 65%;
+margin: auto;
+padding: 15px;
+margin-top: 30px;
+margin-bottom: 30px;
+border-radius: 10px;
+
+}
+.titleh3{
+text-align: center;
+color: #000;
+
+}
+.titlediv5{
+      margin-top: 10px;
+
+}
+.titleinput1{
+    margin-left: 5px;
+}
+
+.titlediv6{
+    text-align: center;
+    font-size: 30px;
+    margin-top: 20px;
+    color:rgb(4, 4, 121);
+
+}
+.titlediv7{
+
+    text-align: center;
+    margin-top: 40px;
+}
+.li0{
+    text-decoration: line-through;
+}
+
